@@ -1,0 +1,7 @@
+# Contains your cloud logins: never commit
+rclone.conf
+*.conf
+# Transfer logs can contain your file and folder names
+logs/
+*.log
+.DS_Store
