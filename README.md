@@ -48,7 +48,7 @@ Windows users: use [WSL](https://learn.microsoft.com/windows/wsl/install), or ru
 
 ### Step 2: Download this toolkit
 ```
-git clone https://github.com/OWNER/cloud-to-cloud.git ~/cloud-to-cloud
+git clone https://github.com/davistui/cloud-to-cloud.git ~/cloud-to-cloud
 cd ~/cloud-to-cloud
 ```
 (Or click **Code → Download ZIP** on GitHub and unzip it into your home folder.)
